@@ -1,0 +1,28 @@
+{
+  "name": "lab_sem11",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElPunch/Lab-DID.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ElPunch/Lab-DID/issues"
+  },
+  "homepage": "https://github.com/ElPunch/Lab-DID#readme",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "did-jwt": "^8.0.18",
+    "did-resolver": "^5.0.1",
+    "ethers": "^6.17.0",
+    "ethr-did": "^3.0.38",
+    "ethr-did-resolver": "^14.1.0"
+  }
+}
